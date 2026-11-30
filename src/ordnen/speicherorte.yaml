@@ -27,6 +27,23 @@ blocks:
 
             On the pages before, you sorted files and found them by their path. On this page you will compare where
             files can be stored. First, convert the units.
+      - type: table
+        caption:
+          de: Die Einheiten, wie wir in dieser App rechnen
+          en: The units, as we count in this app
+        header:
+          - { de: Einheit, en: Unit }
+          - { de: so viel, en: as much as }
+        rowHeaders: true
+        rows:
+          - - { de: 1 Byte, en: 1 byte }
+            - { de: 8 Bit, en: 8 bits }
+          - - { de: 1 Kilobyte (KB), en: 1 kilobyte (KB) }
+            - { de: 1000 Byte, en: 1000 bytes }
+          - - { de: 1 Megabyte (MB), en: 1 megabyte (MB) }
+            - { de: 1000 Kilobyte, en: 1000 kilobytes }
+          - - { de: 1 Gigabyte (GB), en: 1 gigabyte (GB) }
+            - { de: 1000 Megabyte, en: 1000 megabytes }
       - type: number
         id: gb-in-mb
         text:
@@ -50,8 +67,8 @@ blocks:
               en: You divided. MB are smaller than GB, so you need more of them. Multiply by 1000.
           - answer: 200
             message:
-              de: Ein GB sind 1000 MB, nicht 100. Schau in die Tabelle auf der Seite „Das brauchst du hier“.
-              en: One GB is 1000 MB, not 100. Look at the table on the page “What you need here”.
+              de: Ein GB sind 1000 MB, nicht 100. Schau in die Tabelle oben auf dieser Seite.
+              en: One GB is 1000 MB, not 100. Look at the table above on this page.
         explanation:
           de: 1 GB = 1000 MB, also 2 GB = 2 · 1000 MB = 2000 MB. Ein Video von 1 Minute hat ungefähr 100 MB. Mit 20 Minuten Video ist das Tablet voll.
           en: 1 GB = 1000 MB, so 2 GB = 2 · 1000 MB = 2000 MB. A video of 1 minute is about 100 MB. With 20 minutes of video the tablet is full.
@@ -61,6 +78,40 @@ blocks:
       de: Drei Orte für Mias Dateien
       en: Three places for Mia's files
     blocks:
+      - type: labelled-figure
+        image: images/glaeserner-computer.svg
+        source:
+          de: eigene Zeichnung aus lernapps/informatik-computer
+          en: own drawing from lernapps/informatik-computer
+        licence: CC-BY-4.0
+        alt:
+          de: >-
+            Ein Tablet aus Glas. Innen sieht man einen grauen Chip, einen grünen Riegel und ein oranges Kästchen.
+          en: >-
+            A tablet made of glass. Inside you can see a grey chip, a green bar and an orange box.
+        caption:
+          de: "Der gläserne Computer: ein Tablet aus Glas. Das orange Kästchen (3) ist der Festspeicher."
+          en: "The glass computer: a tablet made of glass. The orange box (3) is the storage."
+        labels:
+          - { x: 33, y: 40, text: { de: "Prozessor: rechnet", en: "processor: calculates" } }
+          - {
+              x: 55,
+              y: 32,
+              text:
+                {
+                  de: "Arbeitsspeicher: hält, woran gerade gearbeitet wird",
+                  en: "memory: holds what is being worked on right now",
+                },
+            }
+          - {
+              x: 77,
+              y: 65,
+              text:
+                {
+                  de: "Festspeicher: hebt auf, auch ohne Strom. Hier liegen Mias Dateien.",
+                  en: "storage: keeps things, even without power. This is where Mia's files are.",
+                },
+            }
       - type: labelled-figure
         image: images/speicherorte.svg
         source:

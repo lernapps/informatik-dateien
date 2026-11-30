@@ -6,15 +6,16 @@ title:
   en: "My files: organise, store, protect"
 intro:
   de: >-
-    Mia ist 11 Jahre alt und geht in die Klasse 6b. Sie hat ein Tablet. Darauf liegen Fotos, Lieder und Texte für die
-    Schule. Im ersten Kapitel hilfst du Mia, Ordnung zu machen: Du legst Dateien in Ordner, findest sie über ihren
-    Pfad wieder und vergleichst Tablet, USB-Stick und Cloud. Im zweiten Kapitel, ein Jahr später, schützt du ihre
-    Dateien: mit einer Sicherung, sicheren Passwörtern und Schutz vor Schadsoftware. Für die Klassen 5 bis 8.
+    Für die Klassen 5 bis 8: Mia aus der 6b hat ein Tablet mit Fotos, Liedern und Texten, auch von der Klassenfahrt an
+    den Seeberg, und ihre Freunde Selin und Jona kommen vor. Im ersten Kapitel hilfst du Mia, Ordnung zu machen: Du
+    legst Dateien in Ordner, findest sie über ihren Pfad wieder und vergleichst Tablet, USB-Stick und Cloud. Im
+    zweiten Kapitel, ein Jahr später, schützt du ihre Dateien mit einer Sicherung, sicheren Passwörtern und Schutz
+    vor Schadsoftware.
   en: >-
-    Mia is 11 and in class 6b. She has a tablet. On it there are photos, songs and texts for school. In the first
-    chapter you help Mia tidy it up: you put files into folders, find them again by their path and compare the tablet,
-    a USB stick and the cloud. In the second chapter, one year later, you protect her files: with a backup, secure
-    passwords and protection against malware. For ages 10 to 14.
+    For ages 10 to 14: Mia from class 6b has a tablet with photos, songs and texts, also from the class trip to
+    Seeberg, and her friends Selin and Jona appear. In the first chapter you help Mia tidy up: you put files into
+    folders, find them again by their path and compare the tablet, a USB stick and the cloud. In the second chapter,
+    one year later, you protect her files with a backup, secure passwords and protection against malware.
 languages: [de, en]
 # every exercise that draws tasks by number starts at task 1 (young learners)
 tasks: { start: first }

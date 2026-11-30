@@ -30,13 +30,13 @@ blocks:
           de: |
             Mia hat gestern ihr Referat für das Fach Deutsch geschrieben und gespeichert. Heute findet sie es nicht.
 
-            Auf dieser Seite lernst du, wie du Dateien so ablegst, dass du sie wiederfindest. Dafür brauchst du den
-            Baum wieder.
+            Auf dieser Seite lernst du, wie du Dateien so ablegst, dass du sie wiederfindest. Dafür brauchst du einen
+            Baum, unten erklärt.
           en: |
             Yesterday Mia wrote her speech for German class and saved it. Today she cannot find it.
 
-            On this page you will learn how to store files so that you can find them again. For this you need the
-            tree that you already know.
+            On this page you will learn how to store files so that you can find them again. For this you need a
+            tree, explained below.
       - type: single-choice
         id: was-hilft
         text:
@@ -77,15 +77,41 @@ blocks:
         text:
           de: |
             Mia macht für alles, was zusammengehört, einen **Ordner**: einen für die Schule, einen für Fotos, einen
-            für Musik. Danach sieht ihr Tablet aus wie ein Baum: oben die Wurzel (hellblau), das ist das Tablet selbst.
-            Darunter die Ordner (mit gelbem Ordner-Zeichen). Ganz unten die **Dateien** mit gestricheltem Rand, das
-            sind die Blätter. Im Ordner Fotos steckt noch ein Ordner: Seeberg, für die Fotos der Klassenfahrt.
+            für Musik. Danach sieht ihr Tablet aus wie ein Baum. Ein Kästchen im Baum heißt **Knoten**. Oben die Wurzel
+            (hellblau), das ist das Tablet selbst. Darunter die Ordner (gelb). Ganz unten die
+            **Dateien** mit gestricheltem Rand, das sind die **Blätter**: Knoten ohne Knoten darunter. Im Ordner Fotos
+            liegt der Ordner Seeberg.
           en: |
             Mia makes a **folder** for everything that belongs together: one for school, one for photos, one for
-            music. After that, her tablet looks like a tree: at the top is the root (light blue), which is the tablet
-            itself. Below it are the folders (with a yellow folder sign). At the very bottom are the **files** with a
-            dashed border, which are the leaves. Inside the folder Photos there is another folder: Seeberg, for the
-            photos of the class trip.
+            music. After that, her tablet looks like a tree. A box in the tree is called a **node**. At the top is the root
+            (light blue), which is the tablet itself. Below it are the folders (yellow). At the very
+            bottom are the **files** with a dashed border, which are the **leaves**: nodes with no nodes below them.
+            Inside the folder Photos is the folder Seeberg.
+      - type: labelled-figure
+        image: images/baum-zimmer.svg
+        source:
+          de: eigene Zeichnung aus lernapps/informatik-daten-codieren
+          en: own drawing from lernapps/informatik-daten-codieren
+        licence: CC-BY-4.0
+        alt:
+          de: "Ein Baum. Oben steht 6b. Drei Linien führen nach unten zu den Zimmern 13, 22 und 9. Unter jedem Zimmer stehen zwei Kinder in Kästchen mit gestricheltem Rand."
+          en: "A tree. At the top it says 6b. Three lines lead down to the rooms 13, 22 and 9. Below each room there are two children in boxes with a dashed border."
+        caption:
+          de: "Zimmerplan der Klassenfahrt an den Seeberg: Mia, Selin, Jona und die anderen der 6b."
+          en: "Room plan of the class trip to Seeberg: Mia, Selin, Jona and the others of 6b."
+        labels:
+          - { x: 66, y: 12, text: { de: "Wurzel: der oberste Knoten", en: "root: the top node" } }
+          - {
+              x: 67,
+              y: 27,
+              text: { de: "Kante: eine Linie zwischen zwei Knoten", en: "edge: a line between two nodes" },
+            }
+          - { x: 5, y: 38, text: { de: "Knoten: ein Kästchen im Baum", en: "node: a box in the tree" } }
+          - {
+              x: 97,
+              y: 69,
+              text: { de: "Blatt: ein Knoten ohne Knoten darunter", en: "leaf: a node with no nodes below it" },
+            }
       - type: vue-component
         component: Ordnerbaum
         props:
