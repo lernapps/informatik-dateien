@@ -47,8 +47,8 @@ Picture: Mia, with glasses and a purple jacket, looks puzzled at her tablet with
 
 Yesterday Mia wrote her speech for German class and saved it. Today she cannot find it.
 
-On this page you will learn how to store files so that you can find them again. For this you need the
-tree that you already know.
+On this page you will learn how to store files so that you can find them again. For this you need a
+tree, explained below.
 
 - Exercise `was-hilft` (below)
 
@@ -58,7 +58,7 @@ Mia makes a **folder** for everything that belongs together: one for school, one
 music. After that, her tablet looks like a tree. A box in the tree is called a **node**. At the top is the root
 (light blue), which is the tablet itself. Below it are the folders (yellow). At the very
 bottom are the **files** with a dashed border, which are the **leaves**: nodes with no nodes below them.
-Inside the folder Photos is the folder Seeberg (class trip).
+Inside the folder Photos is the folder Seeberg.
 
 Picture: A tree. At the top it says 6b. Three lines lead down to the rooms 13, 22 and 9. Below each room there are two children in boxes with a dashed border. Caption: Room plan of the class trip to Seeberg: Mia, Selin, Jona and the others of 6b. Labels: 1 root: the top node, 2 edge: a line between two nodes, 3 node: a box in the tree, 4 leaf: a node with no nodes below it
 

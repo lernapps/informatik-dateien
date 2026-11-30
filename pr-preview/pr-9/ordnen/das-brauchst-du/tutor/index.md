@@ -43,11 +43,11 @@ Kurz wiederholt: Festspeicher, Ausschneiden und Einfügen, der Baum, Bit und Byt
 
 ### Bestandteile eines Computers
 
-In diesem Kapitel räumst du Mias Tablet auf. Dafür brauchst du vier Dinge, die du schon gelernt hast. Lies
+Hier steht, was du schon gelernt hast und was du brauchst. Lies
 jeden Teil und frag dich: Kann ich das schon?
 
 Kannst du das schon? Ich kann die wichtigsten Bestandteile eines Computers benennen und ihre Aufgaben
-beschreiben. Für dieses Kapitel ist einer wichtig: Was Mia speichert, liegt im **Festspeicher**. Dort
+beschreiben. Wichtig ist einer: Was man speichert, liegt im **Festspeicher**. Dort
 bleibt es, auch wenn das Tablet aus ist.
 
 ### Programme bedienen
@@ -59,17 +59,14 @@ sicher nutzen.
 - **Ausschneiden** merkt sich etwas, damit du es woanders hinlegen kannst.
 - **Einfügen** legt es an einer neuen Stelle wieder hin.
 
-In diesem Kapitel schneidest du Dateien aus und fügst sie in einem Ordner ein.
-
 ### Baum als Datenstruktur
 
 Kannst du das schon? Ich kann hierarchische Informationen als Baum mit Wurzel, Knoten, Kanten und
-Blättern darstellen. Mias Tablet wird gleich genauso ein Baum.
+Blättern darstellen.
 
 ### Bit und Byte
 
 Kannst du das schon? Ich kann die Einheiten Bit, Byte, Kilobyte, Megabyte und Gigabyte erklären und
 Datenmengen damit vergleichen. Du brauchst sie auf der Seite „Speicherorte vergleichen“.
 
-Fehlt dir etwas davon? Dann schau zuerst auf der Seite des Bausteins nach, oben auf dieser Seite. Sonst
-geht es los: Mia sucht ihr Referat.
+Fehlt dir etwas davon? Dann schau zuerst auf der Seite des Bausteins nach, oben auf dieser Seite.

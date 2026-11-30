@@ -47,8 +47,8 @@ Bild: Mia mit Brille und lila Jacke schaut ratlos auf ihr Tablet mit türkiser H
 
 Mia hat gestern ihr Referat für das Fach Deutsch geschrieben und gespeichert. Heute findet sie es nicht.
 
-Auf dieser Seite lernst du, wie du Dateien so ablegst, dass du sie wiederfindest. Dafür brauchst du den
-Baum wieder.
+Auf dieser Seite lernst du, wie du Dateien so ablegst, dass du sie wiederfindest. Dafür brauchst du einen
+Baum, unten erklärt.
 
 - Aufgabe `was-hilft` (unten)
 
@@ -58,7 +58,7 @@ Mia macht für alles, was zusammengehört, einen **Ordner**: einen für die Schu
 für Musik. Danach sieht ihr Tablet aus wie ein Baum. Ein Kästchen im Baum heißt **Knoten**. Oben die Wurzel
 (hellblau), das ist das Tablet selbst. Darunter die Ordner (gelb). Ganz unten die
 **Dateien** mit gestricheltem Rand, das sind die **Blätter**: Knoten ohne Knoten darunter. Im Ordner Fotos
-liegt der Ordner Seeberg (Klassenfahrt).
+liegt der Ordner Seeberg.
 
 Bild: Ein Baum. Oben steht 6b. Drei Linien führen nach unten zu den Zimmern 13, 22 und 9. Unter jedem Zimmer stehen zwei Kinder in Kästchen mit gestricheltem Rand. Bildunterschrift: Zimmerplan der Klassenfahrt an den Seeberg: Mia, Selin, Jona und die anderen der 6b. Beschriftungen: 1 Wurzel: der oberste Knoten, 2 Kante: eine Linie zwischen zwei Knoten, 3 Knoten: ein Kästchen im Baum, 4 Blatt: ein Knoten ohne Knoten darunter
 

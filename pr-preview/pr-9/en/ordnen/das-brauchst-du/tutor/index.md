@@ -43,11 +43,10 @@ A short reminder: storage, cut and paste, the tree, bits and bytes.
 
 ### Computer components
 
-In this chapter you will tidy up Mia's tablet. For this you need four things that you have already learnt.
-Read each part and ask yourself: can I do this already?
+Here is what you have already learnt and what you need. Read each part and ask yourself: can I do this already?
 
 Can you do this already? I can name the main components of a computer and describe what they do. One of
-them matters for this chapter: what Mia saves is kept in **storage**. It stays there even when the tablet
+them matters here: what you save is kept in **storage**. It stays there even when the tablet
 is off.
 
 ### Using application software
@@ -58,12 +57,10 @@ Can you do this already? I can use the basic functions of programs, such as open
 - **Cut** remembers something so that you can put it somewhere else.
 - **Paste** puts it back down in a new place.
 
-In this chapter you will cut files and paste them into a folder.
-
 ### Trees
 
 Can you do this already? I can show information with levels as a tree with a root, nodes, edges and
-leaves. Mia's tablet will soon be a tree just like this.
+leaves.
 
 ### Bits and bytes
 
@@ -71,4 +68,4 @@ Can you do this already? I can explain the units bit, byte, kilobyte, megabyte a
 to compare amounts of data. You will need them on the page “Comparing storage locations”.
 
 Is any of this missing for you? Then look at the page of that building block first, at the top of this
-page. Otherwise, let's start: Mia is looking for her speech.
+page.
