@@ -80,7 +80,7 @@ blocks:
             für Musik. Danach sieht ihr Tablet aus wie ein Baum. Ein Kästchen im Baum heißt **Knoten**. Oben die Wurzel
             (hellblau), das ist das Tablet selbst. Darunter die Ordner (gelb). Ganz unten die
             **Dateien** mit gestricheltem Rand, das sind die **Blätter**: Knoten ohne Knoten darunter. Im Ordner Fotos
-            steckt noch der Ordner Seeberg (Klassenfahrt).
+            liegt der Ordner Seeberg (Klassenfahrt).
           en: |
             Mia makes a **folder** for everything that belongs together: one for school, one for photos, one for
             music. After that, her tablet looks like a tree. A box in the tree is called a **node**. At the top is the root
