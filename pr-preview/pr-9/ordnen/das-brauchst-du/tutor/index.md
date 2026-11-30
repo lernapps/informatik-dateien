@@ -67,6 +67,6 @@ Blättern darstellen.
 ### Bit und Byte
 
 Kannst du das schon? Ich kann die Einheiten Bit, Byte, Kilobyte, Megabyte und Gigabyte erklären und
-Datenmengen damit vergleichen. Du brauchst sie auf der Seite „Speicherorte vergleichen“.
+Datenmengen damit vergleichen.
 
 Fehlt dir etwas davon? Dann schau zuerst auf der Seite des Bausteins nach, oben auf dieser Seite.

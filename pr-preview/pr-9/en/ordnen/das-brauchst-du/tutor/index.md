@@ -65,7 +65,7 @@ leaves.
 ### Bits and bytes
 
 Can you do this already? I can explain the units bit, byte, kilobyte, megabyte and gigabyte and use them
-to compare amounts of data. You will need them on the page “Comparing storage locations”.
+to compare amounts of data.
 
 Is any of this missing for you? Then look at the page of that building block first, at the top of this
 page.
