@@ -30,13 +30,13 @@ blocks:
           de: |
             Mia hat gestern ihr Referat für das Fach Deutsch geschrieben und gespeichert. Heute findet sie es nicht.
 
-            Auf dieser Seite lernst du, wie du Dateien so ablegst, dass du sie wiederfindest. Dafür brauchst du den
-            Baum wieder.
+            Auf dieser Seite lernst du, wie du Dateien so ablegst, dass du sie wiederfindest. Dafür brauchst du einen
+            Baum, unten erklärt.
           en: |
             Yesterday Mia wrote her speech for German class and saved it. Today she cannot find it.
 
-            On this page you will learn how to store files so that you can find them again. For this you need the
-            tree that you already know.
+            On this page you will learn how to store files so that you can find them again. For this you need a
+            tree, explained below.
       - type: single-choice
         id: was-hilft
         text:
@@ -80,13 +80,13 @@ blocks:
             für Musik. Danach sieht ihr Tablet aus wie ein Baum. Ein Kästchen im Baum heißt **Knoten**. Oben die Wurzel
             (hellblau), das ist das Tablet selbst. Darunter die Ordner (gelb). Ganz unten die
             **Dateien** mit gestricheltem Rand, das sind die **Blätter**: Knoten ohne Knoten darunter. Im Ordner Fotos
-            liegt der Ordner Seeberg (Klassenfahrt).
+            liegt der Ordner Seeberg.
           en: |
             Mia makes a **folder** for everything that belongs together: one for school, one for photos, one for
             music. After that, her tablet looks like a tree. A box in the tree is called a **node**. At the top is the root
             (light blue), which is the tablet itself. Below it are the folders (yellow). At the very
             bottom are the **files** with a dashed border, which are the **leaves**: nodes with no nodes below them.
-            Inside the folder Photos is the folder Seeberg (class trip).
+            Inside the folder Photos is the folder Seeberg.
       - type: labelled-figure
         image: images/baum-zimmer.svg
         source:
